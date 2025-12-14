@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Watchful Privacy Policy</title>
+    <style>
+      :root {
+        --bg: #0b0f17;
+        --card: rgba(255, 255, 255, 0.06);
+        --text: rgba(255, 255, 255, 0.92);
+        --muted: rgba(255, 255, 255, 0.68);
+        --accent: #f4b400;
+        --border: rgba(255, 255, 255, 0.12);
+      }
+      @media (prefers-color-scheme: light) {
+        :root {
+          --bg: #f7f8fb;
+          --card: #ffffff;
+          --text: #14171f;
+          --muted: #5a6472;
+          --accent: #b87900;
+          --border: rgba(20, 23, 31, 0.12);
+        }
+      }
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, "Apple Color Emoji",
+          "Segoe UI Emoji";
+        background: radial-gradient(1200px 600px at 50% -10%, rgba(244, 180, 0, 0.25), transparent 60%), var(--bg);
+        color: var(--text);
+        line-height: 1.6;
+      }
+      .wrap {
+        max-width: 920px;
+        margin: 0 auto;
+        padding: 40px 18px 60px;
+      }
+      header {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 14px;
+        margin-bottom: 18px;
+      }
+      .brand {
+        display: flex;
+        gap: 12px;
+        align-items: center;
+      }
+      .logo {
+        width: 44px;
+        height: 44px;
+        border-radius: 12px;
+        background: linear-gradient(135deg, rgba(244, 180, 0, 1), rgba(244, 180, 0, 0.55));
+        box-shadow: 0 12px 30px rgba(244, 180, 0, 0.22);
+      }
+      h1 {
+        margin: 0;
+        font-size: 26px;
+        letter-spacing: -0.02em;
+      }
+      .sub {
+        margin: 4px 0 0;
+        color: var(--muted);
+        font-size: 14px;
+      }
+      .pill {
+        border: 1px solid var(--border);
+        padding: 8px 10px;
+        border-radius: 999px;
+        color: var(--muted);
+        font-size: 12px;
+        white-space: nowrap;
+        background: rgba(255, 255, 255, 0.02);
+      }
+      .card {
+        border: 1px solid var(--border);
+        background: var(--card);
+        border-radius: 16px;
+        padding: 18px;
+      }
+      h2 {
+        margin: 18px 0 8px;
+        font-size: 16px;
+        letter-spacing: -0.01em;
+      }
+      h2:first-of-type {
+        margin-top: 0;
+      }
+      p,
+      li {
+        color: var(--muted);
+      }
+      ul {
+        margin: 8px 0 0;
+        padding-left: 18px;
+      }
+      a {
+        color: var(--accent);
+        text-decoration: none;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+      .footer {
+        margin-top: 14px;
+        color: var(--muted);
+        font-size: 12px;
+      }
+      code {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+        font-size: 0.95em;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <div class="brand">
+          <div class="logo" aria-hidden="true"></div>
+          <div>
+            <h1>Privacy Policy — Watchful</h1>
+            <div class="sub">This page is intended to be used as the App Store “Privacy Policy URL”.</div>
+          </div>
+        </div>
+        <div class="pill">Effective date: 2025-12-14</div>
+      </header>
+
+      <main class="card">
+        <h2>Summary</h2>
+        <ul>
+          <li>
+            <strong>Primary storage</strong>: Watchful uses Apple <strong>iCloud / CloudKit Private Database</strong> to sync
+            logs between your devices. Your CloudKit data is associated with <strong>your Apple ID</strong> and is not
+            publicly accessible.
+          </li>
+          <li><strong>No third‑party media hosting</strong>: Watchful does not upload your photos/videos to third‑party servers for storage.</li>
+          <li><strong>Ads</strong>: Watchful uses <strong>Google AdMob</strong> to display advertisements.</li>
+        </ul>
+
+        <h2>Information We Process</h2>
+        <p>Depending on how you use Watchful, the app may process the following categories of information:</p>
+        <ul>
+          <li><strong>Camera and microphone access</strong> (microphone is used when recording video).</li>
+          <li><strong>Photos and videos</strong> related to detections (may be synced via iCloud/CloudKit if enabled).</li>
+          <li>
+            <strong>Detection metadata</strong> such as detection time, person count, bounding boxes, device name, and a
+            location label you set in the app (e.g., “Living Room”).
+          </li>
+          <li><strong>Push notifications</strong> via APNs and CloudKit subscriptions (if enabled).</li>
+          <li><strong>Advertising data (AdMob)</strong> for ad delivery and measurement.</li>
+        </ul>
+
+        <h2>How We Use Information</h2>
+        <ul>
+          <li>Provide core app functions (detection, log creation, local viewing).</li>
+          <li>Sync logs across your devices using iCloud/CloudKit (if enabled).</li>
+          <li>Send notifications (if enabled).</li>
+          <li>Display ads and measure ad performance (AdMob).</li>
+        </ul>
+
+        <h2>Where Your Data Is Stored</h2>
+        <ul>
+          <li><strong>On-device</strong>: cached media files and local copies of CloudKit assets.</li>
+          <li><strong>iCloud / CloudKit (Private Database)</strong>: if iCloud sync is enabled.</li>
+        </ul>
+
+        <h2>Sharing and Disclosure</h2>
+        <p>We do not sell your personal information.</p>
+        <ul>
+          <li><strong>Apple</strong> (iCloud/CloudKit, APNs): syncing and notifications.</li>
+          <li><strong>Google AdMob</strong>: advertising and measurement.</li>
+        </ul>
+
+        <h2>Data Retention</h2>
+        <ul>
+          <li>Logs and related data are retained until you delete them in the app (and/or from your iCloud account).</li>
+          <li>Ad-related data retention is governed by Google/AdMob.</li>
+        </ul>
+
+        <h2>Your Choices and Controls</h2>
+        <ul>
+          <li>Disable iCloud sync (if available in settings) and/or sign out of iCloud on your device.</li>
+          <li>Disable notifications in iOS Settings.</li>
+          <li>Delete logs inside the app.</li>
+        </ul>
+
+        <h2>Children’s Privacy</h2>
+        <p>Watchful is not directed to children under 13, and we do not knowingly collect personal information from children.</p>
+
+        <h2>Changes to This Policy</h2>
+        <p>We may update this policy from time to time. The “Effective date” indicates the latest revision date.</p>
+
+        <h2>Contact</h2>
+        <p>
+          If you have questions about this Privacy Policy, contact:
+          <a href="mailto:privacy@watchfulapp.example">privacy@watchfulapp.example</a>
+          (replace with your real contact email)
+        </p>
+
+        <div class="footer">
+          Prefer the Markdown version? See <a href="./PRIVACY_POLICY.md">PRIVACY_POLICY.md</a>.
+          <br />
+          Support page: <a href="https://ch-neural.github.io/watchful-support/">Watchful Support</a>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
+
+
